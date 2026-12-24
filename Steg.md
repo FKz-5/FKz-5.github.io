@@ -1,3 +1,3 @@
 ## Christmas
 
-![คำอธิบายรูป](./image/xmas_newyear_2027.png)
+![คำอธิบายรูป](./image/chokanan_newyear_xmas.png)
